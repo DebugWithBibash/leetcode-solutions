@@ -2,7 +2,10 @@
 
 My LeetCode solutions in Python, with my idea, my first try, and the time and space complexity for each one.
 
-| # | Problem | Topic | Time | Space |
-|---|---|---|---|---|
-| 1 | [Two Sum](arrays-hashing/0001_two_sum.py) | Hash map | O(n) | O(n) |
-| 2053 | [Kth Distinct String](arrays-hashing/2053_kth_distinct_string.py) | Hash map | O(n) | O(n) |
+| # | Problem | Topic | Time | Space | From |
+|---|---|---|---|---|---|
+| 1 | [Two Sum](arrays-hashing/0001_two_sum.py) | Hash map | O(n) | O(n) | [LeetCode](https://leetcode.com/problems/two-sum/) |
+| 53 | [Kadane's Algorithm (Maximum Subarray)](subarray/0053_maximum_subarray.py) | Subarray | O(n) | O(1) | [takeUforward](https://takeuforward.org), [LeetCode](https://leetcode.com/problems/maximum-subarray/) |
+| 169 | [Majority Element-I](arrays-hashing/0169_majority_element.py) | Hash map | O(n) | O(n) | [takeUforward](https://takeuforward.org), [LeetCode](https://leetcode.com/problems/majority-element/) |
+| 229 | [Majority Element-II](arrays-hashing/0229_majority_element_ii.py) | Hash map | O(n) | O(n) | [takeUforward](https://takeuforward.org), [LeetCode](https://leetcode.com/problems/majority-element-ii/) |
+| 2053 | [Kth Distinct String](arrays-hashing/2053_kth_distinct_string.py) | Hash map | O(n) | O(n) | [LeetCode](https://leetcode.com/problems/kth-distinct-string-in-an-array/) |
